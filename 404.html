@@ -1,0 +1,88 @@
+---
+layout: default
+title: Page not found
+permalink: /404.html
+description: "That page is not on ByteSizedSecurity. The link may be old or mistyped."
+og_title: "Page not found"
+sitemap: false
+noindex: true
+meta_robots: noindex
+hide_sidebar_search: true
+---
+
+{%- comment -%}
+  GitHub Pages only uses a file named 404.html at the published site
+  root. This site's permalink style ends in a slash, so Jekyll would
+  otherwise write the page to /404/index.html and Pages would keep
+  serving its stock 404. permalink: /404.html forces _site/404.html.
+
+  Do not set schema_type. head.html emits WebPage JSON-LD when that
+  field is WebPage or CollectionPage, and this page should not have it.
+  meta_robots emits exactly noindex. sitemap: false keeps it out of
+  sitemap.xml (the sitemap plugin also drops /404.html). It is not a
+  post, so the archive search and the hand-maintained llms.txt lists
+  do not include it.
+
+  Links and assets go through relative_url, which always starts with
+  /. Pages serves this file for a missing URL at any depth, so a
+  path-relative asset would 404.
+{%- endcomment -%}
+
+<div class="flex flex-col lg:flex-row gap-12">
+  <div class="flex-1 min-w-0">
+    <div class="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-700 p-6 md:p-10">
+      <header class="mb-8 border-b border-gray-200 dark:border-gray-700 pb-6">
+        <h1 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-100 leading-tight mb-2">Page not found</h1>
+        <p class="text-gray-600 dark:text-gray-400 font-sans">That link may be old or mistyped.</p>
+      </header>
+
+      <form action="{{ '/archive/' | relative_url }}" method="get" class="mb-10 flex flex-col sm:flex-row gap-3" role="search">
+        <div class="flex items-center gap-3 bg-surface border border-gray-300 dark:border-gray-700 focus-within:border-primary focus-within:ring-1 focus-within:ring-primary px-4 h-12 min-w-0 flex-1 transition-colors">
+          <span class="text-gray-400 dark:text-gray-500 text-2xl shrink-0">{% include icon.html name="search" %}</span>
+          <label for="not-found-search" class="sr-only">Search articles</label>
+          <input
+            type="search"
+            id="not-found-search"
+            name="q"
+            placeholder="Search titles, categories, and tags"
+            autocomplete="off"
+            class="flex-1 bg-transparent text-base text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-500 focus:outline-none min-w-0">
+        </div>
+        <button type="submit" class="h-12 px-5 shrink-0 bg-gray-900 text-white dark:bg-gray-100 dark:text-gray-900 text-sm font-bold uppercase tracking-wide hover:bg-primary hover:text-white dark:hover:bg-primary dark:hover:text-white transition-colors cursor-pointer">Search</button>
+      </form>
+
+      <h2 class="font-sans font-bold text-sm uppercase tracking-wider text-gray-900 dark:text-gray-100 border-b-2 border-gray-300 dark:border-gray-700 pb-2 mb-4">Recent posts</h2>
+      <ul class="flex flex-col gap-4 mb-10">
+        {% for post in site.posts limit:5 %}
+        <li class="flex flex-col gap-1 min-w-0">
+          <a class="text-base font-bold text-link hover:underline leading-tight" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+          <span class="text-xs text-gray-500 dark:text-gray-400 font-sans">{{ post.date | date: "%b %-d, %Y" }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <nav aria-labelledby="start-here-label" class="mb-10 font-sans">
+        <h2 id="start-here-label" class="font-sans text-xs font-bold uppercase tracking-wider text-primary mb-1">Start here</h2>
+        <ul class="flex flex-col items-start text-base">
+          <li><a href="{{ '/' | relative_url }}" class="inline-block py-3 md:py-1 text-link font-semibold hover:underline">Home</a></li>
+          <li><a href="{{ '/archive/' | relative_url }}" class="inline-block py-3 md:py-1 text-link font-semibold hover:underline">Archive</a></li>
+          <li><a href="{{ '/cybersecurity-career-guide/' | relative_url }}" class="inline-block py-3 md:py-1 text-link font-semibold hover:underline">Cybersecurity career guide</a></li>
+          <li><a href="{{ '/2026/08/10/how-to-get-into-cybersecurity-no-experience/' | relative_url }}" class="inline-block py-3 md:py-1 text-link font-semibold hover:underline">Get into cybersecurity with no experience</a></li>
+          <li><a href="{{ '/remove-personal-information-from-internet/' | relative_url }}" class="inline-block py-3 md:py-1 text-link font-semibold hover:underline">Remove your personal info from the internet</a></li>
+        </ul>
+      </nav>
+
+      {% include newsletter-signup.html id="not-found" placement="not_found" src="not-found" heading="Security Briefing" copy="Get one breach breakdown a week, free. Unsubscribe in one click." %}
+
+      {% if site.nonprofit and site.donate_url %}
+      <p class="mt-2">
+        <a href="{{ site.donate_url }}" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-5 py-3 bg-primary text-white font-sans text-sm font-bold uppercase tracking-wider hover:bg-gray-900 dark:hover:bg-gray-100 dark:hover:text-gray-900 transition-colors">
+          <span class="text-base">{% include icon.html name="favorite" %}</span> Donate
+        </a>
+      </p>
+      {% endif %}
+    </div>
+  </div>
+
+  {% include sidebar.html %}
+</div>
