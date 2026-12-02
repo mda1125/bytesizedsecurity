@@ -54,6 +54,14 @@ plugins:
   - jekyll-sitemap
   - jekyll-last-modified-at
 
+# One limit for /feed.xml, /atom.xml, and /rss.xml. jekyll-feed's
+# template reads site.feed.posts_limit (its default is 10). /atom.xml
+# renders that same template, and /rss.xml copies the entries from the
+# rendered /feed.xml, so this is the only place the length is set.
+# Leave excerpt_only unset so each entry keeps the full post HTML.
+feed:
+  posts_limit: 20
+
 exclude:
   - SECURITY.md
   - node_modules
