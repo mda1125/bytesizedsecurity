@@ -9,13 +9,15 @@ image: "/assets/img/posts/irhythm-data-breach-12-million-patient-records-exposed
 image_width: 1080
 image_height: 1350
 slug: irhythm-data-breach-12-million-patient-records-exposed
-last_modified_at: 2026-10-25
+last_modified_at: 2026-12-02
 description: "Got an iRhythm breach letter, or one people call the Cyberscout letter? It's real. What was exposed, the call center number, and what to do next."
 faq:
   - question: "Is the iRhythm data breach letter real?"
     answer: "Yes. iRhythm began mailing breach notification letters on October 2, 2026, about a June 2026 incident in which data was downloaded from third-party-hosted business applications. The letter is from iRhythm, the maker of the Zio heart monitor patch. To confirm yours, call iRhythm's response line at 1-844-770-7175, Monday through Friday, 8 a.m. to 8 p.m. Eastern."
   - question: "What is the iRhythm Cyberscout letter?"
     answer: "It is the iRhythm data breach notification many recipients search for as the Cyberscout letter. Cyberscout is an identity and breach-response company that companies hire to handle notifications. The letter explains that some of your data was accessed between June 3 and June 8, 2026, and recommends a fraud alert and a credit freeze."
+  - question: "What is the iRhythm c/o CyberScout letter?"
+    answer: "The iRhythm c/o CyberScout letter is the breach notice iRhythm sent about the data breach in this post. Cyberscout handles notifications and call centers, and this letter does not offer credit monitoring. It is legitimate. Freeze your credit."
   - question: "What information was exposed in the iRhythm breach?"
     answer: "Per iRhythm's notice, the data may include your name, address, email address, phone number, iRhythm account number, iRhythm device serial number, patient insurance number, date of service, and date of birth. iRhythm says it does not store payment card or financial account information, and Social Security numbers are not listed."
   - question: "What should I do if I got an iRhythm breach letter?"
@@ -26,6 +28,10 @@ related:
   - "/2026/02/26/lexisnexis-credit-freezes-your-guide-to-identity-protection/"
   - "/2025/12/26/hipaa-security-rule-hospitals-face-impossible-deadlines/"
 ---
+
+## What is the iRhythm c/o CyberScout letter?
+
+> **Direct answer:** The iRhythm c/o CyberScout letter is the breach notice iRhythm sent about the data breach in this post. Cyberscout handles notifications and call centers, and this letter does not offer credit monitoring. It is legitimate. Freeze your credit.
 
 ## Got an iRhythm breach letter? Start here {#letter}
 
@@ -69,6 +75,8 @@ The rest of this post is the original June analysis of how the breach happened.
 - **When**: Ransom communication received June 9, 2026. Materiality determined June 10. [SEC 8-K filed Monday, June 15, per BleepingComputer's reporting](https://www.bleepingcomputer.com/news/security/irhythm-discloses-data-breach-says-hackers-stole-patient-info/).
 - **Scale context**: iRhythm's platform has analyzed over 2 billion hours of curated heartbeat data from more than 12 million patients. The exact count of affected individuals has not been disclosed.
 - **What's safe**: No payment or financial account data (not stored). No reported impact on clinical or medical device systems, patient safety, manufacturing, or financial reporting.
+
+{% include newsletter-signup.html %}
 
 ### What we know
 
