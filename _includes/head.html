@@ -101,8 +101,17 @@
   {% assign seo_title = page.og_title | default: page.title | default: site.title %}
   {% assign seo_image = page.image | default: "/assets/img/default-og.png" %}
   {% if seo_image contains "://" %}{% assign seo_image_url = seo_image %}{% else %}{% assign seo_image_url = seo_image | prepend: site.url %}{% endif %}
+  {%- comment -%}
+    GitHub Pages serves 404.html with status 404 for every missing
+    URL, at any depth. Canonical and og:url pointing at /404.html
+    would claim each of those URLs is that page, and that conflicts
+    with noindex. Google advises against canonicals on noindex and
+    error pages, so both tags are omitted when noindex is set or
+    meta_robots contains noindex.
+  {%- endcomment -%}
+  {%- unless page.noindex or page.meta_robots contains "noindex" %}
 
-  <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | prepend: site.url }}">
+  <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | prepend: site.url }}">{% endunless %}
   <meta name="description" content="{{ seo_description }}">
   <meta name="author" content="{{ site.author.name }}">
   {%- comment -%}
@@ -120,8 +129,8 @@
   {% endif %}
 
   <meta property="og:title" content="{{ seo_title }}">
-  <meta property="og:description" content="{{ seo_description }}">
-  <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | prepend: site.url }}">
+  <meta property="og:description" content="{{ seo_description }}">{% unless page.noindex or page.meta_robots contains "noindex" %}
+  <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | prepend: site.url }}">{% endunless %}
   <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:image" content="{{ seo_image_url }}">
   {%- comment -%}
