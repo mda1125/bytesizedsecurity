@@ -57,7 +57,7 @@ ByteSizedSecurity is an independent cybersecurity blog covering threat intellige
 - 2026-10-30: [Third Party Scripts: Lessons From the Polymarket Hack (2026)](https://blog.bytesizedsecurity.show/2026/10/30/third-party-scripts-polymarket-hack/)
 - 2026-10-26: [AGENTS.md in Downloads: Keep AI Coding Agents Safe (2026)](https://blog.bytesizedsecurity.show/2026/10/26/agents-md-downloads-hijack-ai-coding-agents/)
 - 2026-10-22: [Check Your PHP Version: The 2024 Bug Behind PHP2Shell](https://blog.bytesizedsecurity.show/2026/10/22/php2shell-check-php-version-two-year-delay/)
-- 2026-10-15: [ChatGPT Ads in 2026: How Your Prompts Shape What You See](https://blog.bytesizedsecurity.show/2026/10/15/chatgpt-ads-targeting-prompts-email-phone/)
+- 2026-10-15: [How ChatGPT Ads Target You by Prompt, Email, and Phone](https://blog.bytesizedsecurity.show/2026/10/15/chatgpt-ads-targeting-prompts-email-phone/)
 - 2026-10-08: [Government Data Breach: What the Pentagon Leak Exposes](https://blog.bytesizedsecurity.show/2026/10/08/government-data-breach-dmdc-fbi-personnel-records/)
 - 2026-09-29: [Cyber Security Engineer Jobs: Where They Are, What They Pay](https://blog.bytesizedsecurity.show/2026/09/29/cyber-security-engineer-jobs-where-to-find-them/)
 - 2026-09-26: [Cyber Security Engineer Salary by Experience Level](https://blog.bytesizedsecurity.show/2026/09/26/cyber-security-engineer-salary-by-experience-level/)
