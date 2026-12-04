@@ -1,7 +1,7 @@
 ---
-description: "ChatGPT ads use your prompts, and advertisers target lists of emails and phone numbers. Here is what the ad settings change and what they leave on."
+description: "Advertisers target you by email, phone, and Android ad ID, and your current chat shapes the ad. Turning off personalization won't stop ads. Here's what will."
 layout: post
-title: "ChatGPT Ads in 2026: How Your Prompts Shape What You See"
+title: "How ChatGPT Ads Target You by Prompt, Email, and Phone"
 slug: chatgpt-ads-targeting-prompts-email-phone
 category: "Privacy"
 tags: ["ChatGPT Ads", "Ad Targeting", "Online Privacy"]
