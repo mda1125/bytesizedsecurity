@@ -276,6 +276,16 @@
   .prose li::marker { color: var(--color-text-main); }
   /* Resolves the --color-link token so the link color flips with .dark mode. */
   .prose a { color: var(--color-link); }
+  /*
+    WCAG 1.4.1: these links are color only (#1d4ed8 on #364153 is 1.53:1,
+    #60a5fa on #d1d5dc is 1.72:1). Underline body copy in paragraphs and
+    lists. Nav, footer, buttons, and card titles are not p/li descendants.
+    A utilities-layer no-underline still wins over this components rule.
+  */
+  .prose :is(p, li) a {
+    text-decoration-line: underline;
+    text-underline-offset: 0.15em;
+  }
   .prose a:hover { text-decoration: underline; }
 
   /*
@@ -360,3 +370,23 @@
 .dark .hljs-tag { color: #fda4af; }
 .dark .hljs-deletion { color: #fca5a5; }
 .dark .hljs-addition { color: #86efac; }
+/*
+  The light-theme darkening in highlightjs-github.css also matches these
+  selectors, which have no dark palette of their own. Pin the previous
+  dark-mode colors so that change stays in the light theme.
+*/
+.dark .hljs-regexp { color: #009926; }
+.dark .hljs-builtin-name { color: #0086b3; }
+.dark .hljs-tag .hljs-attr { color: #008080; }
+
+/*
+  WCAG 1.4.3: white on the dark-mode coral fill (#f87171) is 2.76:1.
+  Darken only the filled button. --color-primary stays #f87171, so the
+  header/nav Donate link (coral on #0b1220, 6.77:1) is unchanged.
+  #be5656 is #f87171 scaled toward black with green and blue kept equal,
+  the nearest coral that clears 4.5:1 with white. The footer Donate
+  button already uses red-700 (#c10007, 6.42:1), further from this coral.
+*/
+.dark .bg-primary {
+  background-color: #be5656;
+}
