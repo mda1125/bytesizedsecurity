@@ -2,6 +2,9 @@
 
 github.com style (c) Vasily Polovnyov <vast@whiteants.net>
 
+Token colors below that failed WCAG 1.4.3 on the code background (#f8f8f8)
+are darkened only enough to clear 4.5:1. Passing colors are unchanged.
+
 */
 
 .hljs {
@@ -14,7 +17,7 @@ github.com style (c) Vasily Polovnyov <vast@whiteants.net>
 
 .hljs-comment,
 .hljs-quote {
-  color: #998;
+  color: #727266;
   font-style: italic;
 }
 
@@ -30,7 +33,7 @@ github.com style (c) Vasily Polovnyov <vast@whiteants.net>
 .hljs-variable,
 .hljs-template-variable,
 .hljs-tag .hljs-attr {
-  color: #008080;
+  color: #007f7f;
 }
 
 .hljs-string,
@@ -64,7 +67,7 @@ github.com style (c) Vasily Polovnyov <vast@whiteants.net>
 
 .hljs-regexp,
 .hljs-link {
-  color: #009926;
+  color: #008421;
 }
 
 .hljs-symbol,
@@ -74,11 +77,11 @@ github.com style (c) Vasily Polovnyov <vast@whiteants.net>
 
 .hljs-built_in,
 .hljs-builtin-name {
-  color: #0086b3;
+  color: #007aa4;
 }
 
 .hljs-meta {
-  color: #999;
+  color: #717171;
   font-weight: bold;
 }
 
