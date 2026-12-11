@@ -282,7 +282,7 @@
     lists. Nav, footer, buttons, and card titles are not p/li descendants.
     A utilities-layer no-underline still wins over this components rule.
   */
-  .prose :is(p, li) a {
+  .prose :is(p, li, td, th) a {
     text-decoration-line: underline;
     text-underline-offset: 0.15em;
   }
