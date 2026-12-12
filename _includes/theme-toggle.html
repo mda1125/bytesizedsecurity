@@ -67,9 +67,6 @@ in the mobile menu) Just Work.
         var btn = buttons[i];
         btn.setAttribute('aria-label', labels[state]);
         btn.setAttribute('title', labels[state]);
-        // aria-pressed is intentionally only true for the two explicit choices;
-        // Auto is the unstated default, so it reads as "not pressed".
-        btn.setAttribute('aria-pressed', state === 'dark' ? 'true' : 'false');
         btn.dataset.themeState = state;
         var icons = btn.querySelectorAll('[data-theme-icon]');
         for (var j = 0; j < icons.length; j++) {
