@@ -90,12 +90,25 @@
 </header>
 
 <script>
-  document.getElementById('mobile-menu-btn').addEventListener('click', function() {
-    var menu = document.getElementById('mobile-menu');
-    menu.classList.toggle('hidden');
-    var isOpen = !menu.classList.contains('hidden');
-    document.getElementById('menu-icon-open').classList.toggle('hidden', isOpen);
-    document.getElementById('menu-icon-close').classList.toggle('hidden', !isOpen);
-    this.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-  });
+  (function () {
+    var btn = document.getElementById('mobile-menu-btn');
+
+    function toggleMenu() {
+      var menu = document.getElementById('mobile-menu');
+      menu.classList.toggle('hidden');
+      var isOpen = !menu.classList.contains('hidden');
+      document.getElementById('menu-icon-open').classList.toggle('hidden', isOpen);
+      document.getElementById('menu-icon-close').classList.toggle('hidden', !isOpen);
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    }
+
+    btn.addEventListener('click', toggleMenu);
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape') return;
+      if (btn.getAttribute('aria-expanded') !== 'true') return;
+      toggleMenu();
+      btn.focus();
+    });
+  })();
 </script>
