@@ -101,6 +101,32 @@ function startServer(port) {
   return new Promise((resolve) => server.listen(port, '127.0.0.1', () => resolve(server)));
 }
 
+function assertPrivacyHtml() {
+  const htmlPath = path.join(site, 'remove-personal-information-from-internet/index.html');
+  const html = fs.readFileSync(htmlPath, 'utf8');
+  const desc = html.match(/<meta name="description" content="([^"]*)"/);
+  check(!!desc, 'removal guide meta description is present');
+  if (desc) {
+    check(desc[1].length >= 150 && desc[1].length <= 160, 'removal guide meta description is 150 to 160 characters (' + desc[1].length + ')');
+    check(desc[1].includes('removing your address and phone number from the internet'), 'meta description names address and phone removal');
+  }
+  check(html.includes('>How do you remove your address from the internet?</h2>'), 'address question is an H2');
+  check(html.includes('>How do you remove your phone number from the internet?</h2>'), 'phone question is an H2');
+  const midCopyAt = html.indexOf('Get one privacy briefing a week, free. Unsubscribe in one click.');
+  check(midCopyAt !== -1 && html.indexOf('id="mid-briefing-form"') > midCopyAt, 'privacy-guide mid-post copy');
+  const midAside = html.slice(html.indexOf('class="newsletter-signup'), html.indexOf('id="mid-briefing-form"'));
+  check(midAside.includes('Get one privacy briefing a week') && !midAside.includes('breach breakdown'), 'mid-post box uses privacy copy, not the breach default');
+  const faqScripts = html.match(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g) || [];
+  const faq = faqScripts.find((block) => block.includes('"@type": "FAQPage"') || block.includes('"@type":"FAQPage"'));
+  check(!!faq && faq.includes('How do you remove your address from the internet?'), 'address question is in FAQ schema');
+  check(!!faq && faq.includes('How do you remove your phone number from the internet?'), 'phone question is in FAQ schema');
+  check(html.indexOf('id="remove-address"') !== -1 && html.indexOf('id="remove-address"') < html.indexOf('id="what-does-it-mean"'), 'address section sits before the longer background section');
+  const boxAt = html.indexOf('id="mid-briefing-form"');
+  const listOpen = Math.max(html.lastIndexOf('<ul', boxAt), html.lastIndexOf('<ol', boxAt));
+  const listClose = Math.max(html.lastIndexOf('</ul>', boxAt), html.lastIndexOf('</ol>', boxAt));
+  check(boxAt !== -1 && (listOpen === -1 || listClose > listOpen), 'mid-post signup is not inside a list');
+}
+
 function assertBuiltHtml() {
   const htmlPath = path.join(site, '2026/07/09/amazon-fake-products-2026-spot-avoid/index.html');
   const html = fs.readFileSync(htmlPath, 'utf8');
@@ -133,6 +159,11 @@ async function main() {
   }
   fs.mkdirSync(artifacts, { recursive: true });
   assertBuiltHtml();
+  if (!fs.existsSync(path.join(site, 'remove-personal-information-from-internet/index.html'))) {
+    console.error('Missing removal guide build. Run: bundle exec jekyll build');
+    process.exit(1);
+  }
+  assertPrivacyHtml();
 
   const port = 8766;
   const server = await startServer(port);
@@ -218,6 +249,109 @@ async function main() {
       });
       await page.screenshot({ path: path.join(artifacts, name) });
     }
+
+    const removalPath = '/remove-personal-information-from-internet/';
+
+    async function openRemoval() {
+      hits.length = 0;
+      page._dialogs = [];
+      await page.goto('http://127.0.0.1:' + port + removalPath, { waitUntil: 'networkidle' });
+      await page.evaluate(() => sessionStorage.removeItem('gtag-events'));
+    }
+
+    await openRemoval();
+    const removal = await page.evaluate(() => {
+      const prose = document.querySelector('article .prose');
+      const box = prose.querySelector('.newsletter-signup');
+      const form = document.getElementById('mid-briefing-form');
+      const proseRect = prose.getBoundingClientRect();
+      const boxRect = box.getBoundingClientRect();
+      const next = box.nextElementSibling;
+      function answerWords(id) {
+        const heading = document.getElementById(id);
+        const quote = heading && heading.nextElementSibling;
+        const text = quote ? quote.innerText.replace(/\s+/g, ' ').trim() : '';
+        return { text, count: text ? text.split(' ').length : 0, tag: quote ? quote.tagName : '' };
+      }
+      const scripts = Array.from(document.querySelectorAll('script[type="application/ld+json"]')).map((el) => el.textContent);
+      const faq = scripts.find((block) => block.includes('FAQPage')) || '';
+      return {
+        ratio: (boxRect.top - proseRect.top) / proseRect.height,
+        inList: !!box.closest('ul, ol'),
+        nextTag: next ? next.tagName : '',
+        copy: form.parentElement.querySelector('p').textContent,
+        heading: document.getElementById('mid-briefing-heading').textContent,
+        placement: form.getAttribute('data-newsletter-placement'),
+        bound: form.dataset.newsletterBound || '',
+        address: answerWords('remove-address'),
+        phone: answerWords('remove-phone'),
+        addressInFaq: faq.includes('How do you remove your address from the internet?'),
+        phoneInFaq: faq.includes('How do you remove your phone number from the internet?'),
+        desc: document.querySelector('meta[name="description"]').getAttribute('content')
+      };
+    });
+    check(removal.ratio >= 0.4 && removal.ratio <= 0.5, 'signup sits 40 to 50% down the article (' + removal.ratio.toFixed(3) + ')');
+    check(removal.inList === false, 'signup is not inside a list');
+    check(removal.nextTag === 'H2', 'signup sits after a section break, just before the next heading (' + removal.nextTag + ')');
+    check(removal.copy === 'Get one privacy briefing a week, free. Unsubscribe in one click.', 'removal guide visible copy');
+    check(removal.heading === 'Security Briefing', 'removal guide keeps the shared heading');
+    check(removal.placement === 'mid_post', 'removal guide placement is mid_post');
+    check(removal.bound === '1', 'shared handler bound the removal guide form');
+    check(removal.address.tag === 'BLOCKQUOTE' && removal.address.count > 0 && removal.address.count <= 40, 'address answer is a blockquote of 40 words or less (' + removal.address.count + ')');
+    check(removal.phone.tag === 'BLOCKQUOTE' && removal.phone.count > 0 && removal.phone.count <= 40, 'phone answer is a blockquote of 40 words or less (' + removal.phone.count + ')');
+    check(removal.addressInFaq && removal.phoneInFaq, 'both new questions are in the rendered FAQ schema');
+    check(removal.desc.length >= 150 && removal.desc.length <= 160, 'rendered meta description length (' + removal.desc.length + ')');
+    console.log('address answer (' + removal.address.count + ' words): ' + removal.address.text);
+    console.log('phone answer (' + removal.phone.count + ' words): ' + removal.phone.text);
+    console.log('meta description (' + removal.desc.length + ' chars): ' + removal.desc);
+    console.log('signup article position: ' + (removal.ratio * 100).toFixed(1) + '%');
+
+    await page.evaluate(() => {
+      document.getElementById('remove-address').scrollIntoView();
+    });
+    await page.screenshot({ path: path.join(artifacts, 'removal_address_phone_desktop.png') });
+    await page.evaluate(() => {
+      const box = document.querySelector('article .prose .newsletter-signup');
+      const top = box.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo(0, Math.max(0, top - 120));
+    });
+    await page.screenshot({ path: path.join(artifacts, 'removal_signup_desktop.png') });
+    await page.setViewportSize({ width: 375, height: 812 });
+    await page.evaluate(() => {
+      const box = document.querySelector('article .prose .newsletter-signup');
+      const top = box.getBoundingClientRect().top + window.scrollY;
+      window.scrollTo(0, Math.max(0, top - 80));
+    });
+    await page.screenshot({ path: path.join(artifacts, 'removal_signup_mobile.png') });
+    const removalOverflow = await page.evaluate(() => ({
+      doc: document.documentElement.scrollWidth - document.documentElement.clientWidth,
+      box: document.getElementById('mid-briefing-form').scrollWidth - document.getElementById('mid-briefing-form').clientWidth
+    }));
+    check(removalOverflow.doc <= 1 && removalOverflow.box <= 1, 'removal guide has no horizontal overflow at 375px (' + JSON.stringify(removalOverflow) + ')');
+    await page.setViewportSize({ width: 1280, height: 900 });
+
+    await openRemoval();
+    await page.clock.fastForward(4000);
+    await page.evaluate((id) => {
+      sessionStorage.removeItem('bubble-submits');
+      const form = document.getElementById(id);
+      form.addEventListener('submit', () => {
+        const prev = Number(sessionStorage.getItem('bubble-submits') || '0');
+        sessionStorage.setItem('bubble-submits', String(prev + 1));
+      });
+    }, 'mid-briefing-form');
+    await formLoc('mid-briefing-form').locator('input[type="email"]').fill('reader@example.com');
+    const removalClick = formLoc('mid-briefing-form').locator('button').click();
+    await page.waitForURL((url) => url.pathname.replace(/\/$/, '').endsWith('/subscribed') && url.searchParams.get('src') === 'mid-post');
+    await removalClick;
+    check(hits.length === 1, 'removal guide mid-post posts exactly once (' + hits.length + ')');
+    const removalBody = parseBody(hits[0].body);
+    check(removalBody.email === 'reader@example.com', 'removal guide posts the email');
+    check(removalBody.website === null, 'removal guide does not post company_website');
+    check(isSendFoxSignupUrl(hits[0].url), 'removal guide posts to the exact SendFox URL');
+    const removalEvents = await page.evaluate(() => JSON.parse(sessionStorage.getItem('gtag-events') || '[]'));
+    const removalSignups = removalEvents.filter((event) => event[1] === 'newsletter_signup');
+    check(removalSignups.length === 1 && removalSignups[0][2] && removalSignups[0][2].placement === 'mid_post', 'removal guide fires newsletter_signup for mid_post');
 
     await openPost();
 
