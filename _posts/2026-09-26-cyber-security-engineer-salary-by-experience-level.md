@@ -129,7 +129,8 @@ Across all companies on levels.fyi, the median [security software engineer](http
 
 When you negotiate, ask for the full breakdown in writing: base, target bonus percentage, equity amount, vesting schedule, and any sign-on bonus. Comparing two offers on base alone hides most of the difference.
 
-## Can you make $200,000 a year as a cyber security engineer? {#200k}
+## Can you make $200,000 a year as a cyber security engineer?
+{: id="200k"}
 
 > Yes. The top 10% in the closest BLS category earn over $199,850 in base pay, Indeed's staff-level average is $207,286, and big-tech total compensation passes $200K by the second level.
 

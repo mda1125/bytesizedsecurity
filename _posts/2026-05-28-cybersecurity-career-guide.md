@@ -102,7 +102,8 @@ A few honest caveats on those numbers. CyberSeek and BLS lump many roles togethe
 
 What this table tells you about strategy: the steepest comp curve sits in cloud security and application security at the mid-senior level, which is exactly the [niching advice in the breaking-in playbook](#how-to-break-in). The generalist SOC analyst path tops out earlier than the specialist paths do, and the gap widens every year.
 
-## Can you make $200K a year in cybersecurity? {#200k}
+## Can you make $200K a year in cybersecurity?
+{: id="200k"}
 
 > **Direct answer:** Yes. $200K is a realistic goal for senior and staff security engineers, especially at larger companies. Indeed's staff-level average is $207,286 in base pay alone, and at big tech employers stock and bonus push total compensation past $200K even earlier.
 

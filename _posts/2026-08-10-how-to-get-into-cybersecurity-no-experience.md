@@ -118,7 +118,8 @@ Chasing a "Security Engineer" title with zero background is how good candidates 
 
 Get one of these, do it well for a year or two, and you become an internal candidate for the security team, the strongest position a beginner can hold. If you want the map of where these roles lead and what they pay, the [cybersecurity career guide](/cybersecurity-career-guide/) lays out the full ladder, and [what a security engineer earns by experience level](/2026/09/26/cyber-security-engineer-salary-by-experience-level/) covers pay for that title.
 
-## What should your first 90 days look like? {#90-day-plan}
+## What should your first 90 days look like?
+{: id="90-day-plan"}
 
 > **Direct answer:** Foundations first, then one credential, then proof, then people. Ninety days is enough to learn the basics, start your first cert, ship your first lab write-up, and begin real conversations with people already in the field.
 
