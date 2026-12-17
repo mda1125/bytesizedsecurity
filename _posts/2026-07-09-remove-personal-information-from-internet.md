@@ -1,5 +1,5 @@
 ---
-description: "Use this CISSP-authored guide to remove personal information from the internet, covering data brokers, Google, laws, and what actually sticks in 2026."
+description: "Start removing your address and phone number from the internet with people-search opt-outs, Google delisting, and a quarterly cleanup that actually sticks."
 layout: post
 title: "Remove Personal Information From the Internet: 2026 Guide"
 slug: remove-personal-information-from-internet
@@ -11,8 +11,12 @@ excerpt: "Removing your personal information from the internet is possible, but 
 image: "/assets/img/posts/remove-personal-information-from-internet.webp"
 image_width: 1200
 image_height: 630
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-17
 faq:
+  - question: "How do you remove your address from the internet?"
+    answer: "Opt out of the people-search sites that publish your home address, including <a href=\"https://www.spokeo.com/optout\">Spokeo</a>, <a href=\"https://www.beenverified.com/app/optout/search\">BeenVerified</a>, and <a href=\"https://www.whitepages.com/suppression-requests\">Whitepages</a>. Then use <a href=\"https://support.google.com/websearch/answer/9673730\">Google's Results About You</a> to delist those pages. It hides the result, not the page. Public property records stay public, so repeat the opt-outs every quarter. California residents can file one request on the state's <a href=\"https://privacy.ca.gov/drop/\">Delete Request and Opt-out Platform</a>, and registered brokers delete the personal information they collected about you from other sources, aside from records the law lets them keep."
+  - question: "How do you remove your phone number from the internet?"
+    answer: "Submit the same people-search opt-outs. A phone number on those listings comes down with the profile. Add the number in <a href=\"https://support.google.com/websearch/answer/9673730\">Google's Results About You</a> and request removal of each hit, which takes the result off Google Search. California residents can include a phone number on a <a href=\"https://consumer.drop.privacy.ca.gov/\">DROP</a> request so registered brokers can match their records. For new sign-ups, use a separate number instead of handing out the real one."
   - question: "Can you completely remove your personal information from the internet?"
     answer: "No. Full removal is not realistically achievable. Public records, breach dumps, and cached copies always resurface. A realistic goal is to reduce your exposure by 80–95% across data brokers and Google, then keep pruning quarterly. <a href=\"https://www.nytimes.com/wirecutter/reviews/how-to-disappear-from-the-internet/\">The NYT Wirecutter privacy expert tried and failed to fully disappear</a>."
   - question: "How much does a data removal service cost in 2026?"
@@ -44,6 +48,8 @@ The good news: most of that dossier is legally required to come down if you ask 
 
 **Jump to a section:**
 
+- [How do you remove your address from the internet?](#remove-address)
+- [How do you remove your phone number from the internet?](#remove-phone)
 - [What does "remove personal information from the internet" actually mean?](#what-does-it-mean)
 - [Where is your personal data actually stored?](#where-is-your-data)
 - [How do you opt out of the biggest data brokers?](#data-broker-opt-out)
@@ -54,6 +60,37 @@ The good news: most of that dossier is legally required to come down if you ask 
 - [How do you prevent your data from spreading again?](#prevent-future-leaks)
 - [Why is removing your personal data so hard?](#why-so-hard)
 - [FAQ: what people actually ask about this](#faq)
+
+## How do you remove your address from the internet? {#remove-address}
+
+> Opt out of the people-search sites that publish your home address, then use Google's Results About You tool to delist those pages. Public property records stay up, so repeat the opt-outs every quarter.
+
+Start with the sites that show up when someone searches your name. Open your listing and submit that site's own opt-out:
+
+- [Spokeo](https://www.spokeo.com/optout)
+- [BeenVerified](https://www.beenverified.com/app/optout/search)
+- [Whitepages](https://www.whitepages.com/suppression-requests)
+- [Radaris](https://radaris.com/page/how-to-remove)
+
+The [broker opt-out table](#data-broker-opt-out) has the rest. Most of these listings come down within 7 to 45 days. Save the confirmation email. Some forms drop a request without saying so.
+
+Removing the listing and removing the Google result are separate steps. In [Google's Results About You](https://support.google.com/websearch/answer/9673730), enter your home address and request removal of each hit. Google takes the URL out of Search. Anyone who already has the link can still open the page.
+
+If you live in California, also file one free request on the state's [Delete Request and Opt-out Platform (DROP)](https://privacy.ca.gov/drop/). The form is at [consumer.drop.privacy.ca.gov](https://consumer.drop.privacy.ca.gov/). Registered brokers delete the personal information they collected about you from other sources, aside from records the law lets them keep. A ZIP code is one of the details the form accepts, and more detail makes a match more likely.
+
+County property records stay public. You cannot delete those. Keep the broker copies down, blur your house on Street View using the steps in [the Maps section](#google-maps), and check the people-search sites again next quarter. They rebuild listings from public records.
+
+## How do you remove your phone number from the internet? {#remove-phone}
+
+> Opt out of the same people-search sites, and add your number in Google's Results About You so those pages drop out of search. Use a separate number on new sign-ups so the real one stops spreading.
+
+A phone number listed on a people-search profile comes down with that profile, so submit the opt-outs above first.
+
+Then take the number out of Google. Open [Results About You](https://myactivity.google.com/results-about-you), add your phone number, and request removal of each result. [Google's help page](https://support.google.com/websearch/answer/9673730) covers the same limit as for an address: this drops the result from Search, and it does not delete the page.
+
+If you are a California resident, add the phone number to your [DROP](https://consumer.drop.privacy.ca.gov/) request. The [California Privacy Protection Agency](https://cppa.ca.gov/) form collects a phone number so registered brokers can match the records they hold.
+
+After that, stop giving the real number to forms that do not need it. Warranty cards, store loyalty programs, and public Wi-Fi sign-ups are the usual places it gets copied into another list. Use Google Voice or another separate number for those, as covered in [how to keep your data from spreading again](#prevent-future-leaks).
 
 ## What does "remove personal information from the internet" actually mean? {#what-does-it-mean}
 
@@ -121,7 +158,9 @@ A few practical notes from doing this personally:
 
 If you enjoy the manual work, or you just want to understand how each broker is set up rather than paying a service to abstract it away, my strongest DIY recommendation is [Operation Privacy](https://www.operationprivacy.com/). It publishes step-by-step opt-out walkthroughs for hundreds of brokers, keeps the guides current when brokers change their forms, and is free to use. I have personally used their playbooks with real, verified results, and unlike a paid service, at the end you actually understand the process. If you have a spare weekend, it is the highest-leverage privacy investment you can make.
 
-Under [the California Delete Act (SB 362)](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB362), California residents will eventually get a single-request delete mechanism managed by the state. The California Privacy Protection Agency is standing it up now with a target of full operation in 2026. When that lands, it will meaningfully change the calculus of doing this manually.
+Under [the California Delete Act (SB 362)](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB362), California residents can file one deletion request for the brokers registered with the state. The [California Privacy Protection Agency](https://cppa.ca.gov/) runs that tool as [DROP](https://privacy.ca.gov/drop/). Use it with the manual opt-outs above. It does not cover listings from brokers that are not registered.
+
+{% include newsletter-signup.html copy="Get one privacy briefing a week, free. Unsubscribe in one click." %}
 
 ## How do you remove your info from Google Search? {#google-search-removal}
 
