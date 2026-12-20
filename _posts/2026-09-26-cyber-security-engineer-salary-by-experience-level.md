@@ -1,5 +1,5 @@
 ---
-description: "What cyber security engineers earn at entry, mid, senior, and staff level, plus how bonus, equity, clearance, and industry change the number."
+description: "Cyber security engineer base pay averages $130,521 and runs from about $75K at entry level to over $200K at staff level, before bonus and stock."
 layout: post
 title: "Cyber Security Engineer Salary by Experience Level"
 category: Career
