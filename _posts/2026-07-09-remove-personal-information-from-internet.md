@@ -11,7 +11,7 @@ excerpt: "Removing your personal information from the internet is possible, but 
 image: "/assets/img/posts/remove-personal-information-from-internet.webp"
 image_width: 1200
 image_height: 630
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 faq:
   - question: "How do you remove your address from the internet?"
     answer: "Opt out of the people-search sites that publish your home address, including <a href=\"https://www.spokeo.com/optout\">Spokeo</a>, <a href=\"https://www.beenverified.com/app/optout/search\">BeenVerified</a>, and <a href=\"https://www.whitepages.com/suppression-requests\">Whitepages</a>. Then use <a href=\"https://support.google.com/websearch/answer/9673730\">Google's Results About You</a> to delist those pages. It hides the result, not the page. Public property records stay public, so repeat the opt-outs every quarter. California residents can file one request on the state's <a href=\"https://privacy.ca.gov/drop/\">Delete Request and Opt-out Platform</a>, and registered brokers delete the personal information they collected about you from other sources, aside from records the law lets them keep."
@@ -157,6 +157,8 @@ A few practical notes from doing this personally:
 - **[The EFF maintains an evolving list](https://www.eff.org/issues/privacy)** of privacy tools and broker deep dives if you want to go beyond the top ten.
 
 If you enjoy the manual work, or you just want to understand how each broker is set up rather than paying a service to abstract it away, my strongest DIY recommendation is [Operation Privacy](https://www.operationprivacy.com/). It publishes step-by-step opt-out walkthroughs for hundreds of brokers, keeps the guides current when brokers change their forms, and is free to use. I have personally used their playbooks with real, verified results, and unlike a paid service, at the end you actually understand the process. If you have a spare weekend, it is the highest-leverage privacy investment you can make.
+
+Another option is [f*ck Data Brokers](https://databrokers.dev/), a free, open-source Python tool that runs on your own computer. It prepares opt-out requests based on state data broker registries and can send them from your own email account. It does not search broker sites or confirm deletion, so review every recipient and personal detail before you send, and check the results yourself. ByteSizedSecurity has not tested or endorsed this tool. We include it to give you more ways to remove yourself from data brokers. The site also offers an optional paid managed service.
 
 Under [the California Delete Act (SB 362)](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB362), California residents can file one deletion request for the brokers registered with the state. The [California Privacy Protection Agency](https://cppa.ca.gov/) runs that tool as [DROP](https://privacy.ca.gov/drop/). Use it with the manual opt-outs above. It does not cover listings from brokers that are not registered.
 
