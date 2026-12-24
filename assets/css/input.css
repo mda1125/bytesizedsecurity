@@ -330,6 +330,32 @@
   .dark .prose thead th {
     background: var(--color-gray-800);
   }
+
+  /*
+    About page ElevenLabs Impact Program mark.
+    Light theme shows the black wordmark. Dark theme shows the white
+    wordmark. Both follow the html.dark class from the theme toggle.
+    Height stays modest. Padding around the link matches the logo
+    height, which is the clearance ElevenLabs brand guidelines ask for.
+  */
+  .impact-program-logo-link {
+    display: inline-flex;
+    padding: 2rem;
+  }
+  .impact-program-logo {
+    display: block;
+    height: 2rem;
+    width: auto;
+  }
+  .impact-program-logo-dark {
+    display: none;
+  }
+  .dark .impact-program-logo-light {
+    display: none;
+  }
+  .dark .impact-program-logo-dark {
+    display: block;
+  }
 }
 
 /*
