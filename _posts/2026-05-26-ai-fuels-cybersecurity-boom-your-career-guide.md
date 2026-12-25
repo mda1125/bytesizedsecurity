@@ -1,7 +1,7 @@
 ---
-description: "AI-generated code created a new wave of security demand. Job postings up 11%, pay spiking. The skills, roles, and strategy that get you hired in 2026."
+description: "AI is not replacing cybersecurity jobs. Q1 2026 job postings rose 11% as AI code adds new bugs. See what employers want and how to stand out."
 layout: post
-title: "Cybersecurity Hiring Is Up 11% in 2026: Here's What Changed"
+title: "Is Cybersecurity a Good Career in 2026? Hiring Is Up 11%"
 category: DevSecOps
 tags: ["AI in Cyber", "Cybersecurity Careers", "Future of Work"]
 author: Marc
