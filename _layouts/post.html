@@ -94,9 +94,16 @@ layout: default
       {%- comment -%}
         Wrap every body table in a horizontal scroll container so wide
         kramdown tables scroll inside the article instead of overflowing the
-        viewport on mobile. tabindex lets keyboard users scroll it.
+        viewport on mobile. tabindex, role, and aria-label let keyboard and
+        screen-reader users reach and scroll it.
+
+        Kramdown emits bare <pre> tags. overflow-x:auto on pre makes long
+        lines a scrollable region, so the same keyboard attributes go on
+        each code block. Inner <code> is not given tabindex: scrolling
+        stays on the pre so there is one tab stop per block.
+        Duplicate region labels are numbered in default.html.
       {%- endcomment -%}
-      {{ content | replace: '<table', '<div class="table-scroll" tabindex="0"><table' | replace: '</table>', '</table></div>' }}
+      {{ content | replace: '<table', '<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table' | replace: '</table>', '</table></div>' | replace: '<pre ', '<pre tabindex="0" role="region" aria-label="Scrollable code block" ' | replace: '<pre>', '<pre tabindex="0" role="region" aria-label="Scrollable code block">' }}
     </div>
 
     {% include newsletter-inline.html %}

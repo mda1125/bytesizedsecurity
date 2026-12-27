@@ -15,6 +15,19 @@ are darkened only enough to clear 4.5:1. Passing colors are unchanged.
   background: #f8f8f8;
 }
 
+/*
+  Keep one scrollable region per code block. The parent <pre> is the
+  keyboard-focusable scroller. Let the highlighted <code> grow with its
+  content so its light background still covers every token, and so this
+  inner overflow-x:auto does not become a second tab stop.
+*/
+pre > code.hljs {
+  box-sizing: border-box;
+  overflow-x: visible;
+  width: max-content;
+  min-width: 100%;
+}
+
 .hljs-comment,
 .hljs-quote {
   color: #727266;

@@ -23,6 +23,26 @@
     submit that arrives before this script has bound the real handler.
   {%- endcomment -%}
   <script>{% include newsletter-form.js %}</script>
+  {%- comment -%}
+    axe landmark-unique requires each role=region to have a unique name.
+    Posts can contain several code blocks and tables that share the same
+    short label in HTML. When a page has more than one of a kind, number
+    those labels after parse.
+  {%- endcomment -%}
+  <script>
+    (function () {
+      function uniquify(nodes) {
+        if (nodes.length < 2) return;
+        for (var i = 0; i < nodes.length; i++) {
+          var base = nodes[i].getAttribute('aria-label');
+          if (!base) continue;
+          nodes[i].setAttribute('aria-label', base + ' ' + (i + 1));
+        }
+      }
+      uniquify(document.querySelectorAll('pre[role="region"][aria-label="Scrollable code block"]'));
+      uniquify(document.querySelectorAll('.table-scroll[role="region"][aria-label="Scrollable table"], .overflow-x-auto[role="region"][aria-label="Scrollable table"], .overflow-x-auto[role="region"][aria-label="Scrollable content"]'));
+    })();
+  </script>
 </body>
 </html>
 

@@ -214,6 +214,17 @@
   code {
     font-family: 'Fira Code', 'Monaco', 'Consolas', monospace;
   }
+  /*
+    Keyboard focus for scrollable regions. :focus-visible keeps the ring
+    off mouse clicks. --color-primary flips in .dark so the outline stays
+    visible on both the page background and the dark code block.
+  */
+  pre:focus-visible,
+  .table-scroll:focus-visible,
+  .overflow-x-auto:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
 
   /*
     Body-heading typography.
