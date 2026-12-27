@@ -32,6 +32,9 @@ ByteSizedSecurity is an independent cybersecurity blog covering threat intellige
 
 ### 2026
 
+- 2026-12-27: [Open Weight Models: What the TRACE Act Would Require](https://blog.bytesizedsecurity.show/2026/12/27/open-weight-models-trace-act-identity-checks/)
+  Explains the proposed TRACE Act, H.R. 11301, which would require platforms to register users who upload or download certain open weight AI models, agents, and tools tied to foreign entities of concern. Covers the bill's scope, privacy guardrails, and penalties, then examines the limits of download identity checks and the breach risk of storing identity data.
+
 - 2026-12-22: [How to Prepare for a Cyber Attack at Home](https://blog.bytesizedsecurity.show/2026/12/22/how-to-prepare-for-a-cyber-attack/)
   Adapts the Canadian Centre for Cyber Security's December 2026 household guide, Preparing for a digital disruption (ITSAP.10.009), for readers in any country. Explains what a digital disruption is and why it differs from other emergencies, then walks through the guide's four actions: know which services and connected devices you depend on, plan how to manage without them, test alternatives before you need them, and update the plan as circumstances change. Covers a family communication plan with an out-of-area contact, offline records, backup power, emergency cash and a second way to pay, household members who rely on medical or accessibility technology, passphrases, password managers, MFA, encrypted offline backups, smart-home security, a family safe word, and spotting false alerts and AI-generated scams. Ends with what to do during a disruption, how to reconnect and recover safely, and a one-page checklist.
 
