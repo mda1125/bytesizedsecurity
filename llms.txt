@@ -44,6 +44,7 @@ ByteSizedSecurity is an independent cybersecurity blog covering threat intellige
 
 ## Recent Articles
 
+- 2026-12-29: [Claude Desktop Umber Finch: Fraud Test or Malware?](https://blog.bytesizedsecurity.show/2026/12/29/claude-desktop-umber-finch-device-check/)
 - 2026-12-27: [Open Weight Models: What the TRACE Act Would Require](https://blog.bytesizedsecurity.show/2026/12/27/open-weight-models-trace-act-identity-checks/)
 - 2026-12-08: [Template Injection: When a Form Answer Becomes Code](https://blog.bytesizedsecurity.show/2026/12/08/google-formbox-server-side-template-injection/)
 - 2026-12-07: [GL.iNet GoodCloud: Cloud Management Is Vendor Access](https://blog.bytesizedsecurity.show/2026/12/07/glinet-goodcloud-reverse-shells-vendor-access/)
