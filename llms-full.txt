@@ -32,6 +32,9 @@ ByteSizedSecurity is an independent cybersecurity blog covering threat intellige
 
 ### 2026
 
+- 2026-12-29: [Claude Desktop Umber Finch: Fraud Test or Malware?](https://blog.bytesizedsecurity.show/2026/12/29/claude-desktop-umber-finch-device-check/)
+  Explains the encrypted Umber Finch device-checking module that LiteLoaderCC found inside Claude Desktop, and Anthropic's account of a fraud prevention test on fewer than 10 percent of personal-plan accounts from December 15 to 27, 2026. Covers what Anthropic says the check collected, why critics compared the hidden and encrypted design to malware, the difference between the offline 136-field lab report and the live capture of 26 requested checks, and how to remove the inactive code by updating Claude Desktop.
+
 - 2026-12-27: [Open Weight Models: What the TRACE Act Would Require](https://blog.bytesizedsecurity.show/2026/12/27/open-weight-models-trace-act-identity-checks/)
   Explains the proposed TRACE Act, H.R. 11301, which would require platforms to register users who upload or download certain open weight AI models, agents, and tools tied to foreign entities of concern. Covers the bill's scope, privacy guardrails, and penalties, then examines the limits of download identity checks and the breach risk of storing identity data.
 
