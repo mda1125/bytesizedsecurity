@@ -215,6 +215,15 @@
     font-family: 'Fira Code', 'Monaco', 'Consolas', monospace;
   }
   /*
+    WCAG 1.4.10: long inline code (permission names, filenames, CSP lines)
+    must wrap at 320px instead of pushing the page sideways. Code inside
+    <pre> is excluded so fenced blocks keep horizontal scrolling.
+  */
+  :not(pre) > code {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+  /*
     Keyboard focus for scrollable regions. :focus-visible keeps the ring
     off mouse clicks. --color-primary flips in .dark so the outline stays
     visible on both the page background and the dark code block.
