@@ -1,7 +1,7 @@
 ---
-description: "The myColorado app is offline after an unauthorized user accessed its data. Here is what travelers and digital ID users should do, and how to spot scams."
+description: "An unauthorized user accessed myColorado app data, so Colorado shut the app down. Up to 150,000 users may be affected. Carry a physical ID and watch for scams."
 layout: post
-title: "myColorado App Breach: Why Your Physical ID Still Matters"
+title: "myColorado App Breach: Up to 150,000 Users May Be Affected"
 slug: mycolorado-app-breach-physical-id
 category: "Privacy"
 tags: ["myColorado App", "Colorado Digital ID", "TSA Digital ID"]

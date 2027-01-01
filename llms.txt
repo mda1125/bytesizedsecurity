@@ -51,7 +51,7 @@ ByteSizedSecurity is an independent cybersecurity blog covering threat intellige
 - 2026-12-07: [GL.iNet GoodCloud: Cloud Management Is Vendor Access](https://blog.bytesizedsecurity.show/2026/12/07/glinet-goodcloud-reverse-shells-vendor-access/)
 - 2026-12-03: [ARTEX Honeypots: Why AI Attack Agents Need a Sandbox](https://blog.bytesizedsecurity.show/2026/12/03/artex-honeypots-ai-attack-agent-sandbox/)
 - 2026-11-26: [1Password Breach: Why Zero-Knowledge Protected Vaults](https://blog.bytesizedsecurity.show/2026/11/26/1password-breach-github-zero-knowledge/)
-- 2026-11-25: [myColorado App Breach: Why Your Physical ID Still Matters](https://blog.bytesizedsecurity.show/2026/11/25/mycolorado-app-breach-physical-id/)
+- 2026-11-25: [myColorado App Breach: Up to 150,000 Users May Be Affected](https://blog.bytesizedsecurity.show/2026/11/25/mycolorado-app-breach-physical-id/)
 - 2026-11-19: [AI Debt Collection Flaws: New Agents, Old Bugs](https://blog.bytesizedsecurity.show/2026/11/19/ai-debt-collection-flaws-credit-nirvana/)
 - 2026-11-16: [Meta's Camera Roll Fine: Check Your Photo Permissions](https://blog.bytesizedsecurity.show/2026/11/16/meta-camera-roll-fine-photo-permissions/)
 - 2026-11-15: [Fireworks AI Breach: Third-Party Vendor Risk Lessons](https://blog.bytesizedsecurity.show/2026/11/15/fireworks-ai-breach-third-party-vendor-risk/)
