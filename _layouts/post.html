@@ -102,8 +102,14 @@ layout: default
         each code block. Inner <code> is not given tabindex: scrolling
         stays on the pre so there is one tab stop per block.
         Duplicate region labels are numbered in default.html.
+
+        Kramdown table headers are bare <th> tags, or <th style="...">
+        when a column is aligned. Add scope="col" so each header is
+        associated with its column. Headers that already have scope
+        are left unchanged. Body-row headers, if a later table uses
+        them, get scope="row" from the table header scope plugin.
       {%- endcomment -%}
-      {{ content | replace: '<table', '<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table' | replace: '</table>', '</table></div>' | replace: '<pre ', '<pre tabindex="0" role="region" aria-label="Scrollable code block" ' | replace: '<pre>', '<pre tabindex="0" role="region" aria-label="Scrollable code block">' }}
+      {{ content | replace: '<table', '<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable table"><table' | replace: '</table>', '</table></div>' | replace: '<pre ', '<pre tabindex="0" role="region" aria-label="Scrollable code block" ' | replace: '<pre>', '<pre tabindex="0" role="region" aria-label="Scrollable code block">' | replace: '<th>', '<th scope="col">' | replace: '<th style=', '<th scope="col" style=' }}
     </div>
 
     {% include newsletter-inline.html %}
