@@ -35,6 +35,9 @@ related:
   - "/2026/08/10/how-to-get-into-cybersecurity-no-experience/"
   - "/security-engineer-salary-jobs-career-path/"
   - "/2026/06/25/google-cybersecurity-certification-review/"
+table_captions:
+  - "Cybersecurity roles and median US salaries, 2026"
+  - "Cybersecurity certifications compared, 2026"
 ---
 
 Everyone wants to know how to start a career in cybersecurity right now, and the field keeps telling them to come in while quietly bolting the door behind it.

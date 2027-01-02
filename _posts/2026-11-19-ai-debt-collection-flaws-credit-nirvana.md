@@ -22,6 +22,8 @@ faq:
     answer: "Stay calm and stay skeptical. Verify any collection call or message by contacting your lender through the number in its official app or statement. Do not pay through links sent by text. Review your credit report for accounts or credit checks you do not recognize, and ask your lender whether your account sat on the affected platform."
   - question: "How do you check an AI platform's basic security before trusting it?"
     answer: "Ask the vendor three plain questions. Does any secret ship in your web or mobile code? Does every API check the login token on the server, on every request? Which data and actions does each AI agent reach? Ask for recent penetration test results and a security contact. A vendor unable to answer is a warning sign."
+table_captions:
+  - "Vulnerabilities in the Credit Nirvana platform"
 ---
 
 The AI was new. The bugs were not.

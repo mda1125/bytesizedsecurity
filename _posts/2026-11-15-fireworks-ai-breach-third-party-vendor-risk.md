@@ -22,6 +22,8 @@ faq:
     answer: "Neither one answers what a vendor holds or reaches. Fireworks lists SOC 2 Type 2 and ISO certifications on its <a href=\"https://fireworks.ai/security/bulletins/october-2026-security-incident-update\">incident update</a>, and says inference is zero data retention by default. The incident still touched stored secrets, datasets, and billing data. Ask each vendor for an inventory of your keys and data in its environment."
   - question: "What should affected Uber drivers do?"
     answer: "Read the letter and enroll in the free Cyberscout credit monitoring within 90 days of the letter date, per <a href=\"https://www.iowaattorneygeneral.gov/media/cms/11102026_Uber_Technologies_Inc_089721E61CBAB.pdf\">Uber's notice</a>. Uber reports no misuse found so far. Consider a free credit freeze or fraud alert with Equifax, Experian, and TransUnion, check free reports at annualcreditreport.com, and report identity theft at IdentityTheft.gov."
+table_captions:
+  - "Fireworks AI breach timeline"
 ---
 
 One AI vendor, three companies sending breach notices.

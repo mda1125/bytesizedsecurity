@@ -21,6 +21,8 @@ faq:
     answer: "Neither primary source calls it malware. Critics pointed to hidden, encrypted code decrypted with a key from Anthropic's server, with broad reach into the device. Anthropic says the check did not read chats, documents, or typed text and was unable to control the device, while admitting the code \"was broader than the test required.\" The fair description is undisclosed, overly broad device inspection by a trusted vendor, which shares design traits with malware."
   - question: "How do I remove the inactive Umber Finch code?"
     answer: "Update Claude Desktop. Per <a href=\"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\">Anthropic's notice</a>, the fixed versions are 20.3155.2 on the stable channel, 20.9373.0 or higher on latest, and 19.39161.8 or higher on staggered. The app updates automatically unless you use Linux or your organization manages updates. In those cases, update through apt, ask your IT team, or download the update from claude.ai/download."
+table_captions:
+  - "Who was included in the fraud prevention test"
 ---
 
 Claude Desktop included an encrypted device check called Umber Finch, and the way it was built explains much of the backlash.

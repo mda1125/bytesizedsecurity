@@ -20,6 +20,9 @@ faq:
     answer: "No. Escaping changes characters such as angle brackets in the output, but the template engine runs input before the escaping step. In <a href=\"https://simonkoeck.com/writeups/google-formbox-django-template-rce\">Koeck's test</a>, HTML characters came back escaped while a Django expression still returned 13. The fix is to pass input as data, so it never becomes template text."
   - question: "How do you prevent template injection?"
     answer: "Pass user input into templates as data, never by joining it into template text. Do not let users write templates unless you must, and then use a logic-less engine or a sandbox. <a href=\"https://portswigger.net/web-security/server-side-template-injection\">PortSwigger's guidance</a> adds a locked-down container. Also trim what templates see, and parse stored data instead of running it."
+table_captions:
+  - "Formbox disclosure timeline, 2026"
+  - "How the template bug became code execution"
 ---
 
 A plain web form treated typed answers as code. The fix is one rule.
