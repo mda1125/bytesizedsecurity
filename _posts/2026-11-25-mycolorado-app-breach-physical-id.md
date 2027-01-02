@@ -22,6 +22,8 @@ faq:
     answer: "Treat it as a likely scam until you confirm it yourself. The state says it will notify affected people once its investigation ends. Do not tap links or call numbers in an unexpected message. Check the official myColorado.gov page instead, and report impersonation to the FTC, as <a href=\"https://oit.colorado.gov/protect-yourself-online\">Colorado's Protect Yourself Online page</a> advises."
   - question: "Are digital IDs unsafe after the myColorado breach?"
     answer: "One incident does not make every digital ID unsafe. The lesson is resilience. A digital ID depends on an app, a phone, and a battery, so any of them failing leaves you without ID. Keep your physical card with you, as Colorado law already requires, and treat the phone version as a convenience."
+table_captions:
+  - "What the state has and hasn't said"
 ---
 
 Your phone holds your ID. This week, Colorado showed why your wallet should too.

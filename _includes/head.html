@@ -293,6 +293,17 @@
       background: var(--color-gray-100);
       color: var(--color-gray-900);
     }
+    /*
+      .sr-only captions are position:absolute. On a fully bordered table
+      that can keep the header and body cell borders from collapsing and
+      open a 1px gap. This rule is unlayered so it wins over Tailwind's
+      .border utility. Markdown tables only draw a bottom border, so the
+      selector is limited to tables that already use a full border. The
+      header bottom border still draws the shared line.
+    */
+    table.border > caption.sr-only ~ tbody td {
+      border-top-width: 0;
+    }
   </style>
 
   {% if page.image %}

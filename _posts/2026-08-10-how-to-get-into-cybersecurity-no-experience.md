@@ -24,6 +24,8 @@ faq:
     answer: "No. People switch into cybersecurity in their 30s, 40s, and 50s, and experience from other careers, especially IT, operations, or management, often counts in your favor. It is harder than starting young because the entry rung is crowded, but it is not a barrier."
   - question: "Is it hard to get a cybersecurity job with no experience?"
     answer: "It is harder than the headlines suggest. Entry-level hiring tightened in 2026 even as demand for skilled defenders stays high. The people who break through are the ones who show proof, a home lab, a write-up, a public project, and who network into referrals instead of firing resumes into the void."
+table_captions:
+  - "First cybersecurity certifications compared, 2026"
 ---
 
 Everyone tells you cybersecurity is booming. No one tells you how to get the first job when every posting wants three years of experience you do not have.

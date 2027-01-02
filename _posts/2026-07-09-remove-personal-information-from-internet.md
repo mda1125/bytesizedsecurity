@@ -34,6 +34,9 @@ related:
   - "/2026/07/21/california-drop-tool-data-broker-opt-out/"
   - "/2026/02/26/lexisnexis-credit-freezes-your-guide-to-identity-protection/"
   - "/2025/12/24/shocked-by-your-digital-footprint-take-it-back-now/"
+table_captions:
+  - "How to opt out of the biggest data brokers"
+  - "Paid data removal services compared, 2026"
 ---
 
 The honest version, from someone who has actually done it.

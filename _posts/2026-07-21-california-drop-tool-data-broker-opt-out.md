@@ -22,6 +22,8 @@ faq:
     answer: "Starting August 1, 2026, registered data brokers must process deletion requests at least once every 45 days, <a href=\"https://www.eff.org/deeplinks/2026/07/what-you-need-know-about-californias-drop-tool\">per the EFF's breakdown</a>. Brokers then delete your information and stop selling it, and they keep checking DROP so future requests land on the same recurring cycle."
   - question: "Does the DROP tool remove my information from Google?"
     answer: "No. DROP only reaches companies registered as data brokers with California. Google, Meta, and other platforms you signed up with directly are not on that list, so you still manage those privacy settings yourself. For search results, use Google's Results About You tool alongside your DROP request."
+table_captions:
+  - "What DROP deletes and what it doesn't"
 ---
 
 For years, deleting yourself from data brokers meant filing hundreds of opt-out forms by hand. California turned that into a single request.

@@ -6,6 +6,8 @@ category: Reverse Engineering
 tags: [Ghidra, IDA Pro, Malware Analysis]
 author: Marc
 last_modified_at: 2026-05-28
+table_captions:
+  - "Useful Ghidra keyboard shortcuts"
 ---
 
 Getting started with Ghidra and IDA Pro for analyzing malware binaries. A beginner's guide to disassembling code.

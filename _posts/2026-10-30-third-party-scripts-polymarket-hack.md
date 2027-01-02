@@ -22,6 +22,8 @@ faq:
     answer: "Not once you are logged in. Two-factor authentication checks who you are at sign-in. A malicious script on the page runs inside the session you already opened, so it acts as you without a password or a code. <a href=\"https://status.polymarket.com/history/1\">Polymarket</a> says the script used active sessions, and it reset all of them as part of cleanup."
   - question: "Has DebugBear explained how it was compromised?"
     answer: "Not as of October 30, 2026. In <a href=\"https://x.com/DebugBear/status/2115866496643535293\">its first post</a>, DebugBear said it was impacted by an ongoing security incident and asked RUM customers to remove its embed code. <a href=\"https://x.com/DebugBear/status/2115930681398239278\">A later post</a> said it engaged incident response specialists. Neither post says how attackers got in or whether other customers received the bad file."
+table_captions:
+  - "Defenses against risky third-party scripts"
 ---
 
 The code measuring how fast Polymarket's pages loaded ended up selling its users' bets.
